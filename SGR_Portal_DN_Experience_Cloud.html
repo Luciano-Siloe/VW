@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SGR | Portal do DN · Experience Cloud</title>
+<style>
+html,body{margin:0;min-height:100%;background:#edf2f6}
+body{padding:16px;box-sizing:border-box}
+#sgr-dn-experience{max-width:1500px;margin:0 auto}
+#sgr-dn-experience .cursor-interaction{cursor:pointer}
+#sgr-dn-experience .standalone-icon{font:600 20px/1 "Segoe UI Symbol","Segoe UI",Arial,sans-serif;color:inherit}
+#sgr-dn-experience .pi .standalone-icon{font-size:17px}
+#sgr-dn-experience .metric{color:#173b58}
+#sgr-dn-experience button:focus-visible{outline:2px solid #1468a5;outline-offset:2px}
+@media(max-width:600px){body{padding:0}}
+</style>
+</head><body>
+<div id="sgr-dn-experience">
+<style>
+#sgr-dn-experience{--nav:#183653;--blue:#1468a5;--ink:#16354e;--soft:#f0f4f7;--line:#d6e0e8;--muted:#62768b;--green:#166f55;--amber:#915713;--white:#fff;box-sizing:border-box;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);font-size:13px;line-height:1.4;color-scheme:light}
+#sgr-dn-experience *{box-sizing:border-box}
+#sgr-dn-experience .portal{background:#f4f7f9;border:1px solid #d5e1e9;border-radius:10px;overflow:hidden}
+#sgr-dn-experience .top{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;padding:16px 20px;border-bottom:1px solid #e0e7ed}
+#sgr-dn-experience .brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
+#sgr-dn-experience .brandmark{width:34px;height:34px;border-radius:8px;background:#183653;color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px}
+#sgr-dn-experience .brand strong{font-size:17px;color:#173b58;display:block;line-height:1.1}
+#sgr-dn-experience .brand small{color:#677c90;font-size:11px}
+#sgr-dn-experience .profile{display:flex;align-items:center;gap:8px;white-space:nowrap}
+#sgr-dn-experience .profile strong{font-size:12px;display:block;color:#193b57}
+#sgr-dn-experience .profile small{font-size:10px;color:#617488;display:block}
+#sgr-dn-experience .avatar{width:31px;height:31px;border-radius:50%;background:#e4f1f7;color:#17668f;display:grid;place-items:center;font-weight:700}
+#sgr-dn-experience .nav{display:flex;align-items:center;gap:3px;background:#fff;padding:0 16px;border-bottom:1px solid #dce5ed;overflow:auto;scrollbar-width:thin}
+#sgr-dn-experience .nav button{background:none;border:0;border-bottom:3px solid transparent;color:#466075;font-family:inherit;white-space:nowrap;padding:12px 11px 10px;font-size:12px;font-weight:600}
+#sgr-dn-experience .nav button[aria-selected="true"]{color:#1769a5;border-color:#1769a5;background:#f5faff}
+#sgr-dn-experience .nav button:hover{background:#edf5fa}
+#sgr-dn-experience .main{padding:17px 19px 18px}
+#sgr-dn-experience .hero{background:linear-gradient(110deg,#163b5d,#24608a);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:13px;border-radius:8px;padding:18px 19px;margin-bottom:14px}
+#sgr-dn-experience .hero h1{font-size:22px;font-weight:600;line-height:1.2;margin:3px 0 6px;color:#fff}
+#sgr-dn-experience .hero small{font-size:11px;color:#d9e9f5}
+#sgr-dn-experience .hero p{font-size:12px;color:#e1edf7;margin:0}
+#sgr-dn-experience .hero button{background:white;color:#154975;border:0;border-radius:5px;padding:10px 12px;white-space:nowrap;font-weight:700;font-size:12px;font-family:inherit}
+#sgr-dn-experience .credential{display:flex;align-items:center;gap:6px;font-size:11px;color:#d9ebf8}
+#sgr-dn-experience .credential b{padding:3px 7px;border:1px solid #91b6d5;border-radius:4px;font-weight:600}
+#sgr-dn-experience .top-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+#sgr-dn-experience .metric{border:1px solid #d6e2ec;background:#fff;border-radius:7px;display:flex;align-items:center;gap:10px;padding:13px;min-width:0;text-align:left;font-family:inherit}
+#sgr-dn-experience .metric .mi{width:35px;height:35px;flex:none;border-radius:8px;background:#e9f2f9;color:#236eaa;display:grid;place-items:center}
+#sgr-dn-experience .metric .mi svg{width:20px;height:20px}
+#sgr-dn-experience .metric strong{display:block;color:#164a72;font-size:23px;font-weight:600;line-height:1.15}
+#sgr-dn-experience .metric span{font-size:12px;color:#466079;display:block}
+#sgr-dn-experience .cols{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:12px;align-items:start}
+#sgr-dn-experience .stack{display:grid;gap:12px;min-width:0}
+#sgr-dn-experience .box{border:1px solid #d6e2ec;border-radius:7px;background:#fff;overflow:hidden;min-width:0}
+#sgr-dn-experience .box h2{font-size:15px;color:#1b3953;font-weight:650;margin:0}
+#sgr-dn-experience .boxhead{padding:12px 13px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #e6edf3}
+#sgr-dn-experience .action{background:#176ba6;color:white;font:600 12px "Segoe UI",Arial,sans-serif;border:1px solid #176ba6;padding:7px 10px;border-radius:5px}
+#sgr-dn-experience .action.outline{background:white;color:#17659c;border-color:#b7cede}
+#sgr-dn-experience .link{font:600 12px "Segoe UI",Arial,sans-serif;background:none;border:0;padding:4px 0;color:#17669e;text-align:left}
+#sgr-dn-experience .link:hover{text-decoration:underline}
+#sgr-dn-experience .pending{display:flex;align-items:start;gap:9px;padding:11px 13px;border-bottom:1px solid #eef1f4}
+#sgr-dn-experience .pending:last-child{border-bottom:0}
+#sgr-dn-experience .pi{width:29px;height:29px;flex:none;color:#9a6022;background:#fff1de;border-radius:6px;display:grid;place-items:center}
+#sgr-dn-experience .pi svg{width:16px;height:16px}
+#sgr-dn-experience .pending strong{color:#24465f;font-size:13px;font-weight:600;display:block}
+#sgr-dn-experience .pending small{color:#63798c;font-size:11px;display:block;margin-top:2px}
+#sgr-dn-experience .pending .due{font-size:10px;color:#98601a;margin-top:4px;font-weight:600}
+#sgr-dn-experience .pending .link{margin-left:auto;white-space:nowrap;min-height:29px;align-self:center}
+#sgr-dn-experience .tablewrap{overflow:auto}
+#sgr-dn-experience table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}
+#sgr-dn-experience th{background:#f5f8fa;color:#61788a;font-size:11px;font-weight:600;white-space:nowrap}
+#sgr-dn-experience th,#sgr-dn-experience td{padding:10px 12px;border-bottom:1px solid #e7edf3}
+#sgr-dn-experience td strong{display:block;font-weight:600;color:#244962}
+#sgr-dn-experience td:last-child{text-align:right}
+#sgr-dn-experience tr:last-child td{border:0}
+#sgr-dn-experience .tag{padding:3px 7px;font-size:10px;white-space:nowrap;border-radius:4px;font-weight:600;background:#e7f1fb;color:#1f6098;display:inline-block}
+#sgr-dn-experience .tag.amber{background:#fff0da;color:#965d19}
+#sgr-dn-experience .tag.green{background:#e6f3e9;color:#216d50}
+#sgr-dn-experience .project{padding:13px}
+#sgr-dn-experience .project-top{display:flex;align-items:start;justify-content:space-between;gap:5px}
+#sgr-dn-experience .project strong{font-size:13px;display:block;color:#24465f}
+#sgr-dn-experience .project small{color:#63798c;font-size:11px}
+#sgr-dn-experience .progresslabel{display:flex;justify-content:space-between;font-size:11px;color:#526e85;margin-top:16px}
+#sgr-dn-experience .bar{width:100%;height:7px;background:#dfe8ef;border-radius:7px;overflow:hidden;margin:6px 0 12px}
+#sgr-dn-experience .bar span{display:block;background:#1d81a8;width:45%;height:100%;border-radius:7px}
+#sgr-dn-experience .comm{padding:11px 13px;border-bottom:1px solid #e8edf2}
+#sgr-dn-experience .comm:last-child{border-bottom:0}
+#sgr-dn-experience .comm small{display:block;color:#697f92;font-size:11px;padding-top:2px}
+#sgr-dn-experience .foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 19px;background:white;border-top:1px solid #dfe7ed;color:#62788d;font-size:10px}
+#sgr-dn-experience .page[hidden]{display:none}
+#sgr-dn-experience .pagetitle{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 13px}
+#sgr-dn-experience .pagetitle h2{font-size:19px;margin:0;color:#193f5c}
+#sgr-dn-experience .full{padding:13px}
+#sgr-dn-experience .dialog[hidden]{display:none}
+#sgr-dn-experience .dialog{position:relative;margin:12px 19px 18px;background:#fff;border:1px solid #9dbed8;border-radius:8px;box-shadow:0 5px 17px #18365312;padding:16px}
+#sgr-dn-experience .dialog h2{font-size:17px;margin:0 0 8px;color:#193f5c}
+#sgr-dn-experience .dialog p{font-size:13px;color:#36546a;margin:0 0 11px}
+#sgr-dn-experience .dialog-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+#sgr-dn-experience .dialog label{display:block;font-size:12px;font-weight:600;color:#25465e;margin-bottom:4px}
+#sgr-dn-experience .dialog input,#sgr-dn-experience .dialog select,#sgr-dn-experience .dialog textarea{width:100%;font-family:inherit;font-size:13px;border:1px solid #c4d5e1;border-radius:5px;padding:8px;color:#203d55;background:#fff}
+#sgr-dn-experience .dialog-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:12px}
+#sgr-dn-experience .notice{padding:9px 12px;background:#e6f3e9;border:1px solid #bedcc8;border-radius:6px;color:#216d50;font-size:12px;margin:0 19px 12px}
+#sgr-dn-experience [hidden]{display:none!important}
+@media(max-width:700px){#sgr-dn-experience .main{padding:11px}#sgr-dn-experience .top{padding:10px 11px}#sgr-dn-experience .nav{padding:0 8px}#sgr-dn-experience .cols{grid-template-columns:1fr}#sgr-dn-experience .hero{padding:14px;flex-wrap:wrap}#sgr-dn-experience .hero h1{font-size:20px}#sgr-dn-experience .metric{padding:9px;gap:7px}#sgr-dn-experience .metric .mi{width:29px;height:29px}#sgr-dn-experience .metric span{font-size:11px}#sgr-dn-experience .metric strong{font-size:20px}#sgr-dn-experience .foot{padding:9px 11px}}
+@media(max-width:440px){#sgr-dn-experience .profile>div:last-child{display:none}#sgr-dn-experience .top-metrics{grid-template-columns:1fr}#sgr-dn-experience .metric{flex-direction:row}#sgr-dn-experience .dialog-row{grid-template-columns:1fr}#sgr-dn-experience .pending .link{white-space:normal}#sgr-dn-experience th,#sgr-dn-experience td{padding:7px 8px}}
+</style>
+<div class="portal" aria-label="Exemplo do portal externo da concessionária, DN 003218">
+  <header class="top">
+    <div class="brand"><div class="brandmark">SGR</div><div><strong>Portal da Rede</strong><small>Experience Cloud · visão do concessionário</small></div></div>
+    <div class="profile"><div class="avatar">AH</div><div><strong>Ana Horizonte</strong><small>Gestora do DN 003218</small></div></div>
+  </header>
+  <nav class="nav" aria-label="Navegação do portal">
+    <button class="cursor-interaction" data-page="home" aria-selected="true">Início</button>
+    <button class="cursor-interaction" data-page="requests" aria-selected="false">Minhas solicitações</button>
+    <button class="cursor-interaction" data-page="cadastro" aria-selected="false">Meu cadastro</button>
+    <button class="cursor-interaction" data-page="projects" aria-selected="false">Projetos e obras</button>
+    <button class="cursor-interaction" data-page="docs" aria-selected="false">Documentos e comunicações</button>
+  </nav>
+  <main class="main">
+    <section class="page" data-panel="home">
+      <div class="hero">
+        <div><div class="credential"><b>DN 003218</b><span>Regional Sudeste · Campinas, SP</span></div><h1>Olá, Concessionária Horizonte!</h1><p>Consulte seus processos, envie documentos e acompanhe suas pendências.</p></div>
+        <button class="cursor-interaction" data-new>+ Nova solicitação</button>
+      </div>
+      <div class="top-metrics">
+        <button type="button" class="metric cursor-interaction" data-go="requests"><span class="mi"><span class="standalone-icon" aria-hidden="true">▤</span></span><div><strong id="dn-open-count">3</strong><span>Solicitações em andamento</span></div></button>
+        <button type="button" class="metric cursor-interaction" data-go="projects"><span class="mi"><span class="standalone-icon" aria-hidden="true">▦</span></span><div><strong>1</strong><span>Obra em execução</span></div></button>
+        <button type="button" class="metric cursor-interaction" data-go="docs"><span class="mi"><span class="standalone-icon" aria-hidden="true">◷</span></span><div><strong id="dn-pending-count">2</strong><span>Pendências para ação</span></div></button>
+      </div>
+      <div class="cols">
+        <div class="stack">
+          <section class="box">
+            <div class="boxhead"><h2>Pendências que precisam da sua atenção</h2></div>
+            <div class="pending" data-pending="society"><div class="pi"><span class="standalone-icon" aria-hidden="true">⇧</span></div><div><strong>Complementar documentação societária</strong><small>ALT-2027-0089 · Alteração de participação</small><div class="due">Prazo: 24/03/2027</div></div><button class="link cursor-interaction" data-detail="society">Enviar documento</button></div>
+            <div class="pending" data-pending="tac"><div class="pi"><span class="standalone-icon" aria-hidden="true">▣</span></div><div><strong>Enviar evidência de adequação da fachada</strong><small>TAC-001 · Obra OB-0042</small><div class="due">Prazo: 15/06/2027</div></div><button class="link cursor-interaction" data-detail="tac">Enviar evidência</button></div>
+            <div class="pending" id="dn-no-pending" hidden><div><strong>Nenhuma pendência de envio nesta sessão.</strong></div></div>
+          </section>
+          <section class="box"><div class="boxhead"><h2>Minhas solicitações</h2><button class="link cursor-interaction" data-go="requests">Ver todas</button></div>
+            <div class="tablewrap"><table><thead><tr><th>Protocolo / assunto</th><th>Status</th><th>Atualização</th></tr></thead><tbody id="dn-home-rows">
+              <tr><td><button class="link cursor-interaction" data-detail="society">ALT-2027-0089</button><strong>Alteração societária</strong></td><td><span class="tag amber" id="dn-society-status">Ação do DN</span></td><td>18/03</td></tr>
+              <tr><td><button class="link cursor-interaction" data-detail="support">SUP-2027-0031</button><strong>Apoio à modernização</strong></td><td><span class="tag">Em análise VW</span></td><td>18/03</td></tr>
+              <tr><td><button class="link cursor-interaction" data-detail="project">PRJ-2027-0042</button><strong>Projeto NBD 2.0</strong></td><td><span class="tag green">Projeto recebido</span></td><td>15/03</td></tr>
+            </tbody></table></div>
+          </section>
+        </div>
+        <div class="stack">
+          <section class="box"><div class="boxhead"><h2>Minha obra NBD 2.0</h2><span class="tag">Em execução</span></div><div class="project"><div class="project-top"><div><strong>Reforma de showroom</strong><small>OB-0042 · PRJ-2027-0042</small></div><span class="standalone-icon" aria-hidden="true">▥</span></div><div class="progresslabel"><span>Execução física</span><b>45%</b></div><div class="bar"><span></span></div><small>Próximo marco: vistoria intermediária · 15/06</small><div style="margin-top:11px"><button class="action outline cursor-interaction" data-go="projects">Acompanhar obra</button></div></div></section>
+          <section class="box"><div class="boxhead"><h2>Comunicados e documentos</h2></div><div class="comm"><button class="link cursor-interaction" data-detail="guide">Manual NBD 2.0</button><small>Guia de padrões · Versão vigente (exemplo)</small></div><div class="comm"><button class="link cursor-interaction" data-detail="letter">Comunicado de performance</button><small>Comunicação disponibilizada ao DN · Exemplo</small></div><div class="comm"><button class="link cursor-interaction" data-go="docs">Consultar documentos</button><small>Contratos e arquivos compartilhados</small></div></section>
+        </div>
+      </div>
+    </section>
+    <section class="page" data-panel="requests" hidden><div class="pagetitle"><h2>Minhas solicitações</h2><button class="action cursor-interaction" data-new>+ Nova solicitação</button></div><div class="box"><div class="tablewrap"><table><thead><tr><th>Protocolo / assunto</th><th>Status</th><th>Atualização</th></tr></thead><tbody id="dn-all-rows"></tbody></table></div></div></section>
+    <section class="page" data-panel="cadastro" hidden><div class="pagetitle"><h2>Meu cadastro · DN 003218</h2><button class="action cursor-interaction" data-detail="society">Solicitar alteração</button></div><div class="box full"><strong>Concessionária Horizonte</strong><p>Razão social: Horizonte Comércio de Veículos Ltda.</p><p>Grupo econômico: Grupo Horizonte</p><p>Concessão: Plenária · Ativa</p><p>Localidade: Campinas, SP · Regional Sudeste</p><p>Consultora VW: Marina Vieira</p></div></section>
+    <section class="page" data-panel="projects" hidden><div class="pagetitle"><h2>Projetos e obras</h2></div><div class="box full"><strong>OB-0042 · Reforma de showroom NBD 2.0</strong><div class="progresslabel"><span>Execução física</span><b>45%</b></div><div class="bar"><span></span></div><p>Próximo marco: vistoria intermediária · 15/06/2027</p><p>TAC-001 · Adequar fachada · <span class="tag amber" id="dn-tac-status">Aguardando evidência</span></p><button class="action cursor-interaction" data-detail="tac">Enviar evidência</button></div></section>
+    <section class="page" data-panel="docs" hidden><div class="pagetitle"><h2>Documentos e comunicações</h2></div><div class="box"><div class="comm"><button class="link cursor-interaction" data-detail="guide">Manual NBD 2.0</button><small>Guia de padrões · Exemplo</small></div><div class="comm"><button class="link cursor-interaction" data-detail="letter">Comunicado de performance</button><small>Comunicação compartilhada com o DN · Exemplo</small></div><div class="comm"><button class="link cursor-interaction" data-detail="contract">Contrato de concessão</button><small>Documento do DN · Exemplo</small></div></div></section>
+  </main>
+  <div class="notice" aria-live="polite" id="dn-notice" hidden></div>
+  <section class="dialog" id="dn-dialog" hidden aria-label="Detalhes do registro" aria-live="polite"><h2 id="dn-dialog-title"></h2><div id="dn-dialog-content"></div><div class="dialog-actions"><button class="action outline cursor-interaction" id="dn-close" type="button">Fechar</button><button class="action cursor-interaction" id="dn-submit" type="button" hidden>Confirmar</button></div></section>
+  <footer class="foot"><span>SGR · Portal da Rede</span><span>Protótipo conceitual · Dados fictícios · Sem integração real</span></footer>
+</div>
+<script>
+(function(){
+ const root=document.getElementById("sgr-dn-experience");
+ const q=(s)=>root.querySelector(s),qa=(s)=>Array.from(root.querySelectorAll(s));
+ let pending=2, count=3, currentDetail="", done=new Set(), added=[];
+ const dialog=q("#dn-dialog"), submit=q("#dn-submit"), notice=q("#dn-notice");
+ const data={
+  society:["ALT-2027-0089 · Alteração societária","Envie a documentação solicitada para que a VW possa continuar a análise. A decisão e os pareceres internos não são exibidos ao DN."],
+  tac:["TAC-001 · Evidência de fachada","Anexe a evidência da adequação realizada na fachada. A equipe VW avaliará a conformidade."],
+  support:["SUP-2027-0031 · Apoio à modernização","Solicitação em análise pela VW. Condições aprovadas e status de pagamento serão disponibilizados após a validação."],
+  project:["PRJ-2027-0042 · Projeto NBD 2.0","Projeto recebido. Acompanhe as solicitações de revisão, documentação e os marcos de implantação."],
+  guide:["Manual NBD 2.0","Documento ilustrativo compartilhado pela Volkswagen com a rede. Nenhum arquivo real está incluído."],
+  letter:["Comunicado de performance","Comunicado ilustrativo disponível ao DN. O dossiê jurídico e as aprovações internas permanecem no backoffice."],
+  contract:["Contrato de concessão","Documento ilustrativo da concessão vinculada ao DN 003218."]
+ };
+ function refresh(){
+  q("#dn-open-count").textContent=count;q("#dn-pending-count").textContent=pending;
+  q("#dn-no-pending").hidden=pending!==0;
+  q("#dn-all-rows").innerHTML=q("#dn-home-rows").innerHTML; q("#dn-all-rows").querySelectorAll("[id]").forEach(el=>el.removeAttribute("id"));
+ }
+ function msg(s){notice.textContent=s;notice.hidden=false;}
+ function page(id){qa("[data-page]").forEach(el=>el.setAttribute("aria-selected",String(el.dataset.page===id)));qa("[data-panel]").forEach(el=>el.hidden=el.dataset.panel!==id);dialog.hidden=true;notice.hidden=true;refresh();}
+ function detail(id){
+  const d=data[id]||added.find(x=>x.id===id)?.detail;if(!d)return;
+  notice.hidden=true;currentDetail=id;q("#dn-dialog-title").textContent=d[0];q("#dn-dialog-content").innerHTML="";
+  const p=document.createElement("p");p.textContent=d[1];q("#dn-dialog-content").append(p);
+  if((id==="society"||id==="tac")&&!done.has(id)){const lbl=document.createElement("label");lbl.setAttribute("for","dn-proof");lbl.textContent="Nome do arquivo (simulação)";const input=document.createElement("input");input.id="dn-proof";input.placeholder=id==="tac"?"Evidencia_fachada.jpg":"Documento_societario.pdf";q("#dn-dialog-content").append(lbl,input);submit.textContent="Registrar envio simulado";submit.hidden=false;}else{submit.hidden=true;}
+  dialog.hidden=false;
+ }
+ function newRequest(){currentDetail="new";notice.hidden=true;q("#dn-dialog-title").textContent="Nova solicitação";q("#dn-dialog-content").innerHTML='<div class="dialog-row"><div><label for="dn-type">Tipo</label><select id="dn-type"><option>Alteração cadastral</option><option>Suporte à rede</option><option>Projeto e obras</option></select></div><div><label for="dn-subject">Assunto</label><input id="dn-subject" placeholder="Descreva a solicitação"></div></div><label for="dn-desc">Descrição</label><textarea id="dn-desc" rows="3" placeholder="Detalhes para a equipe VW"></textarea>';submit.textContent="Enviar solicitação simulada";submit.hidden=false;dialog.hidden=false;}
+ function commit(){
+  if(currentDetail==="new"){
+   const subject=q("#dn-subject").value.trim();if(!subject){msg("Preencha o assunto para criar a solicitação.");return;}
+   const id="demo-"+(added.length+1),protocol="SGR-DEMO-"+String(added.length+1).padStart(3,"0");added.push({id,detail:[protocol+" · "+subject,"Solicitação registrada somente neste protótipo. Nenhum dado foi enviado à Volkswagen."]});
+   const tr=document.createElement("tr"),td=document.createElement("td"),b=document.createElement("button"),st=document.createElement("strong");b.className="link cursor-interaction";b.dataset.detail=id;b.textContent=protocol;st.textContent=subject;td.append(b,st);tr.append(td);const s=document.createElement("td");s.innerHTML='<span class="tag">Recebida</span>';tr.append(s);const date=document.createElement("td");date.textContent="Sessão";tr.append(date);q("#dn-home-rows").prepend(tr);count++;refresh();dialog.hidden=true;msg("Solicitação criada nesta simulação: "+protocol);return;
+  }
+  const proof=q("#dn-proof");if(proof&&!proof.value.trim()){msg("Informe um nome de arquivo para simular o envio.");return;}
+  if(["society","tac"].includes(currentDetail)&&!done.has(currentDetail)){
+   done.add(currentDetail);pending=Math.max(0,pending-1);q('[data-pending="'+currentDetail+'"]').hidden=true;
+   if(currentDetail==="society"){q("#dn-society-status").textContent="Em análise VW";q("#dn-society-status").classList.remove("amber");}
+   else{q("#dn-tac-status").textContent="Evidência recebida";q("#dn-tac-status").classList.remove("amber");}
+   dialog.hidden=true;refresh();msg("Envio simulado registrado. Aguardando análise da VW.");
+  }
+ }
+ root.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.page)page(b.dataset.page);else if(b.hasAttribute("data-new"))newRequest();else if(b.dataset.go)page(b.dataset.go);else if(b.dataset.detail)detail(b.dataset.detail);});
+ q("#dn-close").addEventListener("click",()=>{dialog.hidden=true;notice.hidden=true;});submit.addEventListener("click",commit);refresh();
+})();
+</script>
+</div>
+
+</body></html>
